@@ -91,10 +91,10 @@ The initial foundation of the application includes:
 | Phase | Features | Status |
 |---|---|---|
 | 1 | Spring Boot foundation and database setup | Implemented |
-| 2 | Log parsing and normalization | Planned |
-| 3 | Rule-based incident detection | Planned |
-| 4 | Spring AI integration and incident analysis | Planned |
-| 5 | Incident dashboard and history | Planned |
+| 2 | Log parsing and normalization | Implemented |
+| 3 | Rule-based incident detection | Implemented |
+| 4 | Spring AI integration and incident analysis | Implemented |
+| 5 | Incident dashboard and history | Implemented |
 
 ## Local Development Setup
 
